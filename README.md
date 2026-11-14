@@ -1,100 +1,186 @@
-![Header](./headerimage.png)
+<div align="center">
 
-<h1 align="center">Mayur Gadakh</h1>
-<p align="center"><strong>Full-Stack & AI Engineer · SaaS & Fintech · India 🇮🇳</strong></p>
+# Mayur Gadakh
 
-<p align="center">
-  <a href="https://mayurgadakh.dev">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/mayurgadakh/">LinkedIn</a> ·
-  <a href="mailto:mayurgadakh12@gmail.com">Email</a> ·
-  <a href="https://twitter.com/Mayur_S_G">X / Twitter</a>
-</p>
+**Full-stack engineer**
 
-I build **AI SaaS products and fintech systems** with TypeScript, React, Node.js, and PostgreSQL. I enjoy owning the full stack-from database design and background jobs to the interface and deployment.
+<sub>📍 Pune, India</sub>
 
-Currently a **Full Stack Developer at Dapton Technologies**, engineering a multi-tenant payments platform with payment routing, tokenization, subscription billing, and fraud/risk controls.
+<br>
 
-Outside work, I build **[Docup](https://docup.dev)**, **[Makewise](https://makewise.dev)**, and **[Resumly](https://resumly.dev)**-products that help people document code, build apps, and tailor resumes with AI.
+I build payments infrastructure and AI products. At Dapton Technologies I work on a multi-tenant payments platform: routing, tokenization, and fraud and risk controls.
 
-## What I'm building
+On my own I make [Docup](https://docup.dev), [Resumly](https://resumly.dev) and [URLBooth](https://urlbooth.com), each built solo from architecture to first users.
 
-### [Docup](https://docup.dev) - Documentation that keeps up with your code
+<br>
 
-Connect a GitHub repository, generate a documentation draft, edit it, and publish a hosted docs site. When the code changes, Docup updates affected pages and proposes changes to pages you've edited.
+[![Email](https://img.shields.io/badge/Email-mayurgadakh12%40gmail.com-1f2328?style=flat-square&logo=gmail&logoColor=white)](mailto:mayurgadakh12@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-mayurgadakh-1f2328?style=flat-square&logo=github&logoColor=white)](https://github.com/mayurgadakh)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-mayurgadakh-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mayurgadakh)
+[![Portfolio](https://img.shields.io/badge/Portfolio-mayurgadakh.dev-1f2328?style=flat-square&logo=googlechrome&logoColor=white)](https://mayurgadakh.dev)
 
-- **Code-to-docs pipeline:** AI explores repositories through read-only file tools, plans the documentation, and writes pages with bounded concurrency, retries, and model fallback.
-- **Updates from GitHub pushes:** Signed webhooks trigger background jobs that identify affected pages. Manual edits are preserved through suggestions you can review and apply.
-- **Ask AI:** Published docs are chunked and embedded in Qdrant. Readers get streamed answers based on retrieved documentation, with links to the source pages.
-- **Hosted docs:** Markdown-backed rich-text editing, private drafts, custom domains, branding, page search, SEO controls, and reader analytics.
-- **Backend reliability:** Redis caching and rate limits, webhook deduplication, and deployment-aware response caching on Cloudflare Workers.
+</div>
 
-**Built with:** TypeScript · React · vinext · Tailwind CSS · Cloudflare Workers & R2 · PostgreSQL · Drizzle ORM · Redis · Trigger.dev · Vercel AI SDK · Google Vertex AI · Qdrant · Better Auth · Tiptap
+<br>
 
-### [Makewise](https://makewise.dev) - Build and edit web apps through chat
+## Projects
 
-A platform for non-technical users to connect a GitHub repository and modify a web app through a chat interface, with a live preview.
+<table>
+  <tr>
+    <td width="64" valign="top">
+      <a href="https://urlbooth.com"><img src="https://urlbooth.com/apple-touch-icon.png" width="44" height="44" alt="URLBooth"></a>
+    </td>
+    <td valign="top">
+      <b><a href="https://urlbooth.com">URLBooth ↗</a></b> &nbsp;·&nbsp; Screenshot API &nbsp;<sub><code>2026</code></sub>
+      <br><br>
+      A screenshot API that captures any public website as PNG, JPEG or WebP on 30 real device viewports, with cookie banners and ads removed and optional device frames. Available as a REST API and as an MCP server for Claude, Cursor, VS Code and other AI tools.
+      <br><br>
+      <a href="https://urlbooth.com"><img src="https://urlbooth.com/og-image.png" width="460" alt="URLBooth preview"></a>
+      <br><br>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+      <img src="https://img.shields.io/badge/REST_API-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white" alt="REST API">
+      <img src="https://img.shields.io/badge/MCP-4B5563?style=flat-square" alt="MCP">
+      <img src="https://img.shields.io/badge/OAuth-4B5563?style=flat-square" alt="OAuth">
+      <img src="https://img.shields.io/badge/OpenAPI-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white" alt="OpenAPI">
+    </td>
+  </tr>
+  <tr>
+    <td width="64" valign="top">
+      <a href="https://docup.dev"><img src="https://docup.dev/apple-touch-icon.png" width="44" height="44" alt="Docup"></a>
+    </td>
+    <td valign="top">
+      <b><a href="https://docup.dev">Docup ↗</a></b> &nbsp;·&nbsp; AI Documentation Platform &nbsp;<sub><code>2026</code></sub>
+      <br><br>
+      AI-powered documentation-as-a-service that analyzes GitHub repositories and auto-generates searchable, always-up-to-date documentation with semantic search.
+      <br><br>
+      <a href="https://docup.dev"><img src="https://docup.dev/og.png" width="460" alt="Docup preview"></a>
+      <br><br>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+      <img src="https://img.shields.io/badge/OpenAI_API-10A37F?style=flat-square" alt="OpenAI API">
+      <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white" alt="Qdrant">
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+      <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase">
+    </td>
+  </tr>
+  <tr>
+    <td width="64" valign="top">
+      <a href="https://resumly.dev"><img src="https://www.resumly.dev/apple-icon" width="44" height="44" alt="Resumly"></a>
+    </td>
+    <td valign="top">
+      <b><a href="https://resumly.dev">Resumly ↗</a></b> &nbsp;·&nbsp; AI Resume Tailoring Tool &nbsp;<sub><code>2025</code></sub>
+      <br><br>
+      AI-powered resume builder that tailors resumes to specific job descriptions using GPT-4 for ATS optimization and keyword alignment.
+      <br><br>
+      <a href="https://resumly.dev"><img src="https://www.resumly.dev/opengraph-image" width="460" alt="Resumly preview"></a>
+      <br><br>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+      <img src="https://img.shields.io/badge/GPT--4-10A37F?style=flat-square" alt="GPT-4">
+      <img src="https://img.shields.io/badge/Azure_Blob-0078D4?style=flat-square" alt="Azure Blob">
+      <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase">
+    </td>
+  </tr>
+</table>
 
-- Automatically configures the development environment and keeps code out of the main editing flow.
-- Provides controls to create pull requests or push changes to the main branch.
-
-**Built with:** Next.js · TypeScript · AI Agents · Docker · WebContainers · Tailwind CSS
-
-### [Resumly](https://resumly.dev) - AI resume builder
-
-A SaaS application for parsing resumes into structured data, tailoring them to job descriptions, and exporting PDFs, with a focus on ATS keyword alignment.
-
-- Built resume parsing and tailoring workflows using structured JSON and chained prompts.
-- Used Inngest for background AI processing and Azure Blob Storage for files.
-
-**Built with:** React · Next.js · Node.js · PostgreSQL / Supabase · OpenAI API · Inngest · Auth.js · Azure Blob Storage
+<br>
 
 ## Experience
 
-### Dapton Technologies - Full Stack Developer
+<table>
+  <tr>
+    <td width="170" valign="top"><code>Mar 2026 – Present</code></td>
+    <td valign="top">
+      <b>Full Stack Developer</b> · Dapton Technologies<br>
+      <sub>Pune District, Maharashtra, India</sub>
+      <ul>
+        <li>Engineer backend and frontend systems for a multi-tenant payments platform - payment routing logic, tokenized card-data handling, subscription billing, and fraud/risk-control rule engines.</li>
+        <li>Own system architecture decisions, code reviews, and CI/CD workflows under strict security and compliance requirements.</li>
+        <li>Build scoped internal tooling, including AI-assisted data generation workflows for staging/demo environments.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="170" valign="top"><code>Mar 2025 – Jan 2026</code></td>
+    <td valign="top">
+      <b>Junior Software Engineer</b> · Bhumeet Digital Pvt. Ltd.<br>
+      <sub>Nashik, Maharashtra, India</sub>
+      <ul>
+        <li>Developed React UI and Node.js backend for a drone flight planning platform handling 500+ monthly surveys, including an AI anomaly detection interface.</li>
+        <li>Optimized PostgreSQL spatial queries, reducing map tile rendering latency from 8s to 2s - a 75% improvement.</li>
+        <li>Designed RESTful API contracts between the drone hardware SDK and the web dashboard for real-time telemetry.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="170" valign="top"><code>Jun 2024 – Feb 2025</code></td>
+    <td valign="top">
+      <b>Junior Fullstack Developer</b> · Manasvi Tech Solutions Pvt. Ltd.<br>
+      <sub>Nashik, Maharashtra, India</sub>
+      <ul>
+        <li>Built 15+ product features including OAuth flows, role-based dashboards, and RESTful APIs handling 10,000+ daily requests.</li>
+        <li>Cut JS bundle size by 40% and initial page load by 3s, improving Lighthouse scores from ~55 to 85+.</li>
+        <li>Designed and maintained PostgreSQL schemas, keeping API response times under 200ms at peak load.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
-**Mar 2026 – Present · Pune, Maharashtra**
+<br>
 
-- Engineer backend and frontend systems for a multi-tenant payments platform, including payment routing, tokenized card-data handling, subscription billing, and fraud/risk rule engines.
-- Own architecture decisions, code reviews, and CI/CD workflows under security and compliance requirements.
-- Build internal tooling, including AI-assisted data generation for staging and demo environments.
+## Skills
 
-### [Bhumeet Digital Pvt. Ltd.](https://bhumeet.in) - Junior Software Engineer
+<table>
+  <tr>
+    <td width="170" valign="top"><code>Core Stack</code></td>
+    <td valign="top">
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
+      <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
+      <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS">
+      <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express">
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+      <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma">
+    </td>
+  </tr>
+  <tr>
+    <td width="170" valign="top"><code>AI &amp; LLM</code></td>
+    <td valign="top">
+      <img src="https://img.shields.io/badge/OpenAI_API-10A37F?style=flat-square" alt="OpenAI API">
+      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain">
+      <img src="https://img.shields.io/badge/RAG_Architecture-4B5563?style=flat-square" alt="RAG Architecture">
+      <img src="https://img.shields.io/badge/Vector_Embeddings-4B5563?style=flat-square" alt="Vector Embeddings">
+      <img src="https://img.shields.io/badge/QdrantDB-DC244C?style=flat-square&logo=qdrant&logoColor=white" alt="QdrantDB">
+    </td>
+  </tr>
+  <tr>
+    <td width="170" valign="top"><code>Backend &amp; Infra</code></td>
+    <td valign="top">
+      <img src="https://img.shields.io/badge/REST_APIs-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white" alt="REST APIs">
+      <img src="https://img.shields.io/badge/Multi--tenancy-4B5563?style=flat-square" alt="Multi-tenancy">
+      <img src="https://img.shields.io/badge/Row--Level_Security-4B5563?style=flat-square" alt="Row-Level Security">
+      <img src="https://img.shields.io/badge/BullMQ%2FRedis-FF4438?style=flat-square&logo=redis&logoColor=white" alt="BullMQ/Redis">
+      <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase">
+      <img src="https://img.shields.io/badge/Azure_Blob-0078D4?style=flat-square" alt="Azure Blob">
+    </td>
+  </tr>
+  <tr>
+    <td width="170" valign="top"><code>Cloud &amp; DevOps</code></td>
+    <td valign="top">
+      <img src="https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="GCP">
+      <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel">
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+      <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="CI/CD">
+      <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare">
+    </td>
+  </tr>
+</table>
 
-**Mar 2025 – Jan 2026 · Nashik, Maharashtra**
+<br>
 
-- Built React interfaces and Node.js services for a drone flight planning platform handling **500+ monthly surveys**, including an AI anomaly detection interface.
-- Optimized PostgreSQL spatial queries, reducing map tile rendering latency from **8 seconds to 2 seconds**.
-- Designed REST API contracts connecting the drone hardware SDK to the web dashboard for real-time telemetry.
-
-### [Manasvi Tech Solutions Pvt. Ltd.](https://manasvi.tech) - Junior Fullstack Developer
-
-**Jun 2024 – Feb 2025 · Nashik, Maharashtra**
-
-- Delivered **15+ features**, including OAuth flows, role-based dashboards, and REST APIs handling **10,000+ daily requests**.
-- Reduced JavaScript bundle size by **40%** and initial page load time by **3 seconds**, improving Lighthouse scores from approximately **55 to 85+**.
-- Designed and maintained PostgreSQL schemas, keeping API response times below **200 ms** at peak load.
-
-## Technologies I work with
-
-| Area | Technologies |
-| --- | --- |
-| Frontend | TypeScript, React, Next.js, vinext, Tailwind CSS |
-| Backend | Node.js, NestJS, Express, REST APIs, Better Auth, Auth.js |
-| Data & storage | PostgreSQL, Drizzle ORM, Prisma, Redis, Qdrant, Supabase, Cloudflare R2, Azure Blob Storage |
-| AI | Vercel AI SDK, Google Vertex AI, OpenAI API, LangChain, RAG, embeddings, tool calling |
-| Background jobs | Trigger.dev, Inngest, BullMQ |
-| Infrastructure | Cloudflare Workers, Docker, CI/CD, Google Cloud, Azure |
-
-**Engineering focus:** Multi-tenant architecture · Payments & fintech · Authentication & access control · Background workflows · Caching & performance
-
-## What I'm exploring
-
-- Improving retrieval quality and evaluating AI-generated answers.
-- Designing background workflows that recover cleanly from failures.
-- Making applications faster through caching, query optimization, and profiling.
-
-I value consistency, readable code, and building useful products. **Code. Learn. Build. Ship. Repeat.**
-
----
-
-**Open to full-stack and AI engineering opportunities · Remote / Hybrid**
+<div align="center">
+  <sub>© 2026 Mayur Gadakh</sub>
+</div>
