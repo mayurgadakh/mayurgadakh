@@ -10,7 +10,7 @@
 
 I build payments infrastructure and AI products. At Dapton Technologies I work on a multi-tenant payments platform: routing, tokenization, and fraud and risk controls.
 
-On my own I make [Docup](https://docup.dev), [Resumly](https://resumly.dev) and [URLBooth](https://urlbooth.com), each built solo from architecture to first users.
+On my own I make [Docup](https://docup.dev) and [URLBooth](https://urlbooth.com), each built solo from architecture to first users.
 
 <br>
 
@@ -61,24 +61,6 @@ On my own I make [Docup](https://docup.dev), [Resumly](https://resumly.dev) and 
       <img src="https://img.shields.io/badge/OpenAI_API-10A37F?style=flat-square" alt="OpenAI API">
       <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white" alt="Qdrant">
       <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
-      <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase">
-    </td>
-  </tr>
-  <tr>
-    <td width="64" valign="top">
-      <a href="https://resumly.dev"><img src="https://www.resumly.dev/apple-icon" width="44" height="44" alt="Resumly"></a>
-    </td>
-    <td valign="top">
-      <b><a href="https://resumly.dev">Resumly ↗</a></b> &nbsp;·&nbsp; AI Resume Tailoring Tool &nbsp;<sub><code>2025</code></sub>
-      <br><br>
-      AI-powered resume builder that tailors resumes to specific job descriptions using GPT-4 for ATS optimization and keyword alignment.
-      <br><br>
-      <a href="https://resumly.dev"><img src="https://www.resumly.dev/opengraph-image" width="460" alt="Resumly preview"></a>
-      <br><br>
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-      <img src="https://img.shields.io/badge/GPT--4-10A37F?style=flat-square" alt="GPT-4">
-      <img src="https://img.shields.io/badge/Azure_Blob-0078D4?style=flat-square" alt="Azure Blob">
       <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase">
     </td>
   </tr>
